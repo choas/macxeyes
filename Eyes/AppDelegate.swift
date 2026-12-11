@@ -30,7 +30,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSWind
     func applicationDidFinishLaunching(_ notification: Notification) {
         menu.delegate = self
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        item.button?.image = NSImage(systemSymbolName: "eyes", accessibilityDescription: "Eyes")
+        item.button?.image = NSImage(systemSymbolName: "eyes", accessibilityDescription: "macxeyes")
         item.menu = menu
         statusItem = item
 
@@ -145,7 +145,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSWind
 
         menu.addItem(.separator())
         add("Launch at Login", #selector(toggleLogin), checked: SMAppService.mainApp.status == .enabled)
-        add("Quit Eyes", #selector(quit))
+        add("Quit macxeyes", #selector(quit))
     }
 
     @discardableResult

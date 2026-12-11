@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		020ADE7E5BB8755029D95F27 /* EyeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8798DD68EA49FBBB540EC60 /* EyeStyle.swift */; };
+		0A372DA2A78E97D0764B086B /* GazeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16A2E16066BCB7E48A18F7DA /* GazeTests.swift */; };
+		176E51ECE3CD8E924E9AF97A /* EyesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB5E8567DB66C16ED551975C /* EyesView.swift */; };
+		6697B8F0C7DEB3CCC12E7FF9 /* Gaze.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AFB89010AE8594BD6612DF /* Gaze.swift */; };
+		C71F49E7AB481F2F3811D6C1 /* EyeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8798DD68EA49FBBB540EC60 /* EyeStyle.swift */; };
+		CDCDA866F70A7F026822D28E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCED48B4E6998B7B11E95195 /* AppDelegate.swift */; };
+		E16871C955BA2DCB1E3500F8 /* Gaze.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AFB89010AE8594BD6612DF /* Gaze.swift */; };
+		EED1E7AC2A616476208D2EFF /* EyeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045C5D0EEB316BE7F44B51AC /* EyeRenderer.swift */; };
+		F624AA20C2F9BAED74C1EB7A /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3069ECE519E989E78862BBF7 /* Settings.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		045C5D0EEB316BE7F44B51AC /* EyeRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeRenderer.swift; sourceTree = "<group>"; };
+		16A2E16066BCB7E48A18F7DA /* GazeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GazeTests.swift; sourceTree = "<group>"; };
+		3069ECE519E989E78862BBF7 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		35BA35B04F9D9854ADE51AF1 /* macxeyes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = macxeyes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		975E6406E29AEAB893A12C8D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B6AFB89010AE8594BD6612DF /* Gaze.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gaze.swift; sourceTree = "<group>"; };
+		BF5BD98B2C2A79C7B4147466 /* macxeyesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = macxeyesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB5E8567DB66C16ED551975C /* EyesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyesView.swift; sourceTree = "<group>"; };
+		CCED48B4E6998B7B11E95195 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F8798DD68EA49FBBB540EC60 /* EyeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeStyle.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		047BD853051EDAE4B90FAC4D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				35BA35B04F9D9854ADE51AF1 /* macxeyes.app */,
+				BF5BD98B2C2A79C7B4147466 /* macxeyesTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		309178EBB262834E351409C3 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				16A2E16066BCB7E48A18F7DA /* GazeTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		F37EB5F622343FAAE15092CB /* Eyes */ = {
+			isa = PBXGroup;
+			children = (
+				CCED48B4E6998B7B11E95195 /* AppDelegate.swift */,
+				045C5D0EEB316BE7F44B51AC /* EyeRenderer.swift */,
+				F8798DD68EA49FBBB540EC60 /* EyeStyle.swift */,
+				CB5E8567DB66C16ED551975C /* EyesView.swift */,
+				B6AFB89010AE8594BD6612DF /* Gaze.swift */,
+				975E6406E29AEAB893A12C8D /* Info.plist */,
+				3069ECE519E989E78862BBF7 /* Settings.swift */,
+			);
+			path = Eyes;
+			sourceTree = "<group>";
+		};
+		FC59494949F6E01699D629B5 = {
+			isa = PBXGroup;
+			children = (
+				F37EB5F622343FAAE15092CB /* Eyes */,
+				309178EBB262834E351409C3 /* Tests */,
+				047BD853051EDAE4B90FAC4D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A119E166D50893DE30E0359 /* macxeyesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE83183EABBEFDAF575E7580 /* Build configuration list for PBXNativeTarget "macxeyesTests" */;
+			buildPhases = (
+				770DA2AA9DBE5283B3D87D18 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = macxeyesTests;
+			packageProductDependencies = (
+			);
+			productName = macxeyesTests;
+			productReference = BF5BD98B2C2A79C7B4147466 /* macxeyesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		212A2A89CB3301BBF2B7AA61 /* macxeyes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C251D346E6E182280439AD5F /* Build configuration list for PBXNativeTarget "macxeyes" */;
+			buildPhases = (
+				6237896011D81AB458EBD68A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = macxeyes;
+			packageProductDependencies = (
+			);
+			productName = macxeyes;
+			productReference = 35BA35B04F9D9854ADE51AF1 /* macxeyes.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		171A01AA20927DE933656EE9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1A119E166D50893DE30E0359 = {
+						ProvisioningStyle = Manual;
+					};
+					212A2A89CB3301BBF2B7AA61 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 212C8679027ECBB5242F509C /* Build configuration list for PBXProject "macxeyes" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FC59494949F6E01699D629B5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 047BD853051EDAE4B90FAC4D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				212A2A89CB3301BBF2B7AA61 /* macxeyes */,
+				1A119E166D50893DE30E0359 /* macxeyesTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6237896011D81AB458EBD68A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDCDA866F70A7F026822D28E /* AppDelegate.swift in Sources */,
+				EED1E7AC2A616476208D2EFF /* EyeRenderer.swift in Sources */,
+				020ADE7E5BB8755029D95F27 /* EyeStyle.swift in Sources */,
+				176E51ECE3CD8E924E9AF97A /* EyesView.swift in Sources */,
+				E16871C955BA2DCB1E3500F8 /* Gaze.swift in Sources */,
+				F624AA20C2F9BAED74C1EB7A /* Settings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		770DA2AA9DBE5283B3D87D18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C71F49E7AB481F2F3811D6C1 /* EyeStyle.swift in Sources */,
+				6697B8F0C7DEB3CCC12E7FF9 /* Gaze.swift in Sources */,
+				0A372DA2A78E97D0764B086B /* GazeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0B333389BDCE4573F7E27A3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Eyes/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyes;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		10429DCB6BB512738B400298 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		366B1B0AD730C91C64ECEF39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyesTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		557DCC84801B445E5E8D5DE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		8505929D66B987E3CD4FCB4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Eyes/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyes;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D5D26DDFC178A71EFA93DDB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyesTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		212C8679027ECBB5242F509C /* Build configuration list for PBXProject "macxeyes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10429DCB6BB512738B400298 /* Debug */,
+				557DCC84801B445E5E8D5DE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BE83183EABBEFDAF575E7580 /* Build configuration list for PBXNativeTarget "macxeyesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				366B1B0AD730C91C64ECEF39 /* Debug */,
+				D5D26DDFC178A71EFA93DDB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C251D346E6E182280439AD5F /* Build configuration list for PBXNativeTarget "macxeyes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8505929D66B987E3CD4FCB4C /* Debug */,
+				0B333389BDCE4573F7E27A3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 171A01AA20927DE933656EE9 /* Project object */;
+}

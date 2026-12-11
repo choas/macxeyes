@@ -1,4 +1,4 @@
-# Eyes
+# macxeyes
 
 xeyes for macOS: floating eyes that follow the cursor.
 
@@ -8,8 +8,8 @@ xeyes for macOS: floating eyes that follow the cursor.
 ## Build
 
     xcodegen generate
-    xcodebuild -project Eyes.xcodeproj -scheme Eyes -configuration Release -derivedDataPath build build
-    open build/Build/Products/Release/Eyes.app
+    xcodebuild -project macxeyes.xcodeproj -scheme macxeyes -configuration Release -derivedDataPath build build
+    open build/Build/Products/Release/macxeyes.app
 
 ## Add a style
 

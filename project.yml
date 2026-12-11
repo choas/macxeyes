@@ -1,6 +1,6 @@
-name: Eyes
+name: macxeyes
 options:
-  bundleIdPrefix: de.larsgregori
+  bundleIdPrefix: io.github.choas
   deploymentTarget:
     macOS: "15.0"
 settings:
@@ -12,7 +12,7 @@ settings:
     CODE_SIGN_STYLE: Manual
     CODE_SIGN_IDENTITY: "-"
 targets:
-  Eyes:
+  macxeyes:
     type: application
     platform: macOS
     sources: [Eyes]
@@ -26,8 +26,8 @@ targets:
       base:
         ENABLE_HARDENED_RUNTIME: YES
     scheme:
-      testTargets: [EyesTests]
-  EyesTests:
+      testTargets: [macxeyesTests]
+  macxeyesTests:
     type: bundle.unit-test
     platform: macOS
     sources: [Tests, Eyes/EyeStyle.swift, Eyes/Gaze.swift]

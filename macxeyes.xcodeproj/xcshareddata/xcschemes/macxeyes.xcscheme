@@ -15,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "2D51CC7E02359ACE22C422B0"
-               BuildableName = "Eyes.app"
-               BlueprintName = "Eyes"
-               ReferencedContainer = "container:Eyes.xcodeproj">
+               BlueprintIdentifier = "212A2A89CB3301BBF2B7AA61"
+               BuildableName = "macxeyes.app"
+               BlueprintName = "macxeyes"
+               ReferencedContainer = "container:macxeyes.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,10 +32,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "2D51CC7E02359ACE22C422B0"
-            BuildableName = "Eyes.app"
-            BlueprintName = "Eyes"
-            ReferencedContainer = "container:Eyes.xcodeproj">
+            BlueprintIdentifier = "212A2A89CB3301BBF2B7AA61"
+            BuildableName = "macxeyes.app"
+            BlueprintName = "macxeyes"
+            ReferencedContainer = "container:macxeyes.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -44,10 +44,10 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "EDB6ECE51BE96E5688B2525D"
-               BuildableName = "EyesTests.xctest"
-               BlueprintName = "EyesTests"
-               ReferencedContainer = "container:Eyes.xcodeproj">
+               BlueprintIdentifier = "1A119E166D50893DE30E0359"
+               BuildableName = "macxeyesTests.xctest"
+               BlueprintName = "macxeyesTests"
+               ReferencedContainer = "container:macxeyes.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -68,10 +68,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "2D51CC7E02359ACE22C422B0"
-            BuildableName = "Eyes.app"
-            BlueprintName = "Eyes"
-            ReferencedContainer = "container:Eyes.xcodeproj">
+            BlueprintIdentifier = "212A2A89CB3301BBF2B7AA61"
+            BuildableName = "macxeyes.app"
+            BlueprintName = "macxeyes"
+            ReferencedContainer = "container:macxeyes.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -87,10 +87,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "2D51CC7E02359ACE22C422B0"
-            BuildableName = "Eyes.app"
-            BlueprintName = "Eyes"
-            ReferencedContainer = "container:Eyes.xcodeproj">
+            BlueprintIdentifier = "212A2A89CB3301BBF2B7AA61"
+            BuildableName = "macxeyes.app"
+            BlueprintName = "macxeyes"
+            ReferencedContainer = "container:macxeyes.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
