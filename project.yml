@@ -1,0 +1,36 @@
+name: Eyes
+options:
+  bundleIdPrefix: de.larsgregori
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+targets:
+  Eyes:
+    type: application
+    platform: macOS
+    sources: [Eyes]
+    info:
+      path: Eyes/Info.plist
+      properties:
+        LSUIElement: true
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+    settings:
+      base:
+        ENABLE_HARDENED_RUNTIME: YES
+    scheme:
+      testTargets: [EyesTests]
+  EyesTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests, Eyes/EyeStyle.swift, Eyes/Gaze.swift]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES

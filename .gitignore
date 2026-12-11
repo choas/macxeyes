@@ -1,0 +1,5 @@
+.env
+.ai-output/
+build/
+.DS_Store
+xcuserdata/
