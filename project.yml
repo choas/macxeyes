@@ -1,6 +1,6 @@
 name: macxeyes
 options:
-  bundleIdPrefix: io.github.choas
+  bundleIdPrefix: net.choas.mac
   deploymentTarget:
     macOS: "15.0"
 settings:

@@ -184,7 +184,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyes;
+				PRODUCT_BUNDLE_IDENTIFIER = net.choas.mac.macxeyes;
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -268,7 +268,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyesTests;
+				PRODUCT_BUNDLE_IDENTIFIER = net.choas.mac.macxeyesTests;
 				SDKROOT = macosx;
 			};
 			name = Debug;
@@ -345,7 +345,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyes;
+				PRODUCT_BUNDLE_IDENTIFIER = net.choas.mac.macxeyes;
 				SDKROOT = macosx;
 			};
 			name = Debug;
@@ -361,7 +361,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.choas.macxeyesTests;
+				PRODUCT_BUNDLE_IDENTIFIER = net.choas.mac.macxeyesTests;
 				SDKROOT = macosx;
 			};
 			name = Release;
